@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Europass - Hadil Rassas</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #e2e8f0; color: #1e293b; line-height: 1.5; padding: 20px; }
+    
+    /* Barre d'action (cachée à l'impression PDF) */
+    .top-bar { max-width: 900px; margin: 0 auto 15px; display: flex; justify-content: flex-end; }
+    .btn-pdf { background: #0e4194; color: #fff; border: none; padding: 10px 20px; border-radius: 6px; font-weight: bold; cursor: pointer; font-size: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+    .btn-pdf:hover { background: #092c66; }
+
+    /* Feuille A4 Europass */
+    .cv-container { max-width: 900px; margin: auto; background: #fff; display: grid; grid-template-columns: 31% 69%; box-shadow: 0 5px 25px rgba(0,0,0,0.1); min-height: 1120px; }
+
+    /* Colonne gauche (Bleu Europass) */
+    .sidebar { background: #0e4194; color: #fff; padding: 30px 22px; }
+    .europass-badge { font-size: 13px; letter-spacing: 1px; text-transform: uppercase; color: #93c5fd; font-weight: bold; margin-bottom: 20px; display: block; }
+    .photo-placeholder { width: 130px; height: 130px; border-radius: 50%; background: #1e3a8a; border: 3px solid #60a5fa; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight: bold; color: #fff; overflow: hidden; }
+    .photo-placeholder img { width: 100%; height: 100%; object-fit: cover; }
+    
+    .sidebar h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.8px; border-bottom: 1px solid #3b82f6; padding-bottom: 6px; margin: 22px 0 12px; color: #bfdbfe; }
+    .sidebar p, .sidebar li { font-size: 13.5px; margin-bottom: 8px; color: #f1f5f9; }
+    .sidebar ul { list-style: none; }
+    .sidebar li::before { content: "• "; color: #60a5fa; font-weight: bold; }
+
+    /* Colonne droite (Contenu principal) */
+    .main-content { padding: 35px 32px; }
+    .header-name { border-bottom: 3px solid #0e4194; padding-bottom: 15px; margin-bottom: 22px; }
+    .header-name h1 { font-size: 30px; color: #0e4194; text-transform: uppercase; letter-spacing: 0.5px; }
+    .header-name .subtitle { font-size: 16px; color: #475569; font-weight: 600; margin-top: 4px; }
+
+    .section { margin-bottom: 24px; }
+    .section-title { font-size: 17px; color: #0e4194; text-transform: uppercase; font-weight: bold; border-bottom: 1.5px solid #cbd5e1; padding-bottom: 5px; margin-bottom: 14px; }
+    
+    .item { margin-bottom: 14px; }
+    .item-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+    .item-title { font-weight: bold; font-size: 15px; color: #0f172a; }
+    .item-date { font-size: 13px; color: #0e4194; font-weight: 600; background: #eff6ff; padding: 2px 8px; border-radius: 4px; }
+    .item-org { font-size: 14px; color: #475569; font-style: italic; margin-bottom: 4px; }
+    .item p, .item ul { font-size: 13.5px; color: #334155; }
+    .item ul { padding-left: 18px; margin-top: 4px; }
+
+    /* Tableau des langues Europass */
+    table.lang-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 8px; text-align: center; }
+    table.lang-table th, table.lang-table td { border: 1px solid #cbd5e1; padding: 6px 4px; }
+    table.lang-table th { background: #eff6ff; color: #0e4194; font-weight: bold; }
+    table.lang-table td.lang-name { text-align: left; font-weight: bold; padding-left: 8px; }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .top-bar { display: none; }
+      .cv-container { box-shadow: none; width: 100%; max-width: 100%; }
+    }
+    @media (max-width: 768px) {
+      .cv-container { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <button class="btn-pdf" onclick="window.print()">📄 Télécharger / Imprimer en PDF</button>
+  </div>
+
+  <div class="cv-container">
+    <!-- COLONNE GAUCHE -->
+    <aside class="sidebar">
+      <span class="europass-badge">🇪🇺 Curriculum Vitae</span>
+      
+      <!-- Si tu ajoutes une photo photo.jpg, remplace HR par <img src="photo.jpg" alt="Photo"> -->
+      <div class="photo-placeholder">HR</div>
+
+      <h2>Informations Personnelles</h2>
+      <p><strong>Date de naissance :</strong> 14/02/2005</p>
+      <p><strong>Nationalité :</strong> Tunisienne</p>
+      <p><strong>Adresse :</strong> Monastir, Tunisie</p>
+      <p><strong>Téléphone :</strong> +216 XX XXX XXX</p>
+      <p><strong>Email :</strong> ton.email@gmail.com</p>
+
+      <h2>Compétences Techniques</h2>
+      <ul>
+        <li>Instrumentation & Mesures</li>
+        <li>Simulation électronique (Proteus, Tinkercad, Wokwi)</li>
+        <li>Arduino, Raspberry Pi & IoT</li>
+        <li>Programmation & Algorithmique</li>
+        <li>Design graphique (Canva) & Web (HTML/CSS)</li>
+      </ul>
+
+      <h2>Qualités</h2>
+      <ul>
+        <li>Esprit d'équipe & Leadership</li>
+        <li>Organisation & Gestion de projets</li>
+        <li>Communication & Orientation</li>
+      </ul>
+    </aside>
+
+    <!-- COLONNE DROITE -->
+    <main class="main-content">
+      <div class="header-name">
+        <h1>Hadil Rassas</h1>
+        <div class="subtitle">Étudiante en 3ème année Licence en Instrumentation et Mesures</div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">🎓 Éducation et Formation</div>
+        
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Licence en Instrumentation et Mesures (3ème année)</span>
+            <span class="item-date">2024 – Présent</span>
+          </div>
+          <div class="item-org">Faculté des Sciences de Monastir (FSM) — Monastir, Tunisie</div>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Études Universitaires Scientifiques</span>
+            <span class="item-date">2023 – 2024</span>
+          </div>
+          <div class="item-org">Faculté des Sciences de Gabès (FSG) — Gabès, Tunisie</div>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Baccalauréat Scientifique</span>
+            <span class="item-date">Juin 2023</span>
+          </div>
+          <div class="item-org">Ministère de l'Éducation — Tunisie</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">💼 Expériences & Stages</div>
+        
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Stage en Milieu Hospitalier</span>
+            <span class="item-date">Avril – Juin 2026</span>
+          </div>
+          <div class="item-org">Établissement de Santé — Évaluation : 15/20</div>
+          <ul>
+            <li>Découverte, maintenance préventive et manipulation des équipements biomédicaux et dispositifs de mesure.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Fondatrice & Conseillère en Orientation — Cap Étude</span>
+            <span class="item-date">2026 – Présent</span>
+          </div>
+          <div class="item-org">Accompagnement aux études à l'étranger</div>
+          <ul>
+            <li>Orientation académique, préparation des dossiers de pré-inscription (Universitaly) et suivi des candidatures.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title">🤝 Vie Associative & Projets</div>
+        <ul>
+          <li><strong>IEEE FSM Student Branch (2026) :</strong> Membre active (Computer Society & WIE), participation au défi <em>IEEEXtreme</em> et développement d'un projet IoT/capteurs biomédicaux pour le congrès <em>TSYP</em>.</li>
+          <li><strong>Jeune Chambre Internationale (JCI) :</strong> Membre active depuis 3 ans, participation à l'organisation d'actions citoyennes et leadership.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-title">🌍 Compétences Linguistiques</div>
+        <table class="lang-table">
+          <thead>
+            <tr>
+              <th>Langue</th>
+              <th>Comprendre</th>
+              <th>Parler</th>
+              <th>Écrire</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="lang-name">Arabe</td>
+              <td colspan="3">Langue maternelle</td>
+            </tr>
+            <tr>
+              <td class="lang-name">Français</td>
+              <td>C1</td>
+              <td>C1</td>
+              <td>C1</td>
+            </tr>
+            <tr>
+              <td class="lang-name">Italien</td>
+              <td>B2 (TEST ITA L2)</td>
+              <td>B2</td>
+              <td>B1</td>
+            </tr>
+            <tr>
+              <td class="lang-name">Allemand</td>
+              <td>B1/B2 (En cours)</td>
+              <td>B1</td>
+              <td>B1</td>
+            </tr>
+            <tr>
+              <td class="lang-name">Anglais</td>
+              <td>B2</td>
+              <td>B1</td>
+              <td>B2</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
